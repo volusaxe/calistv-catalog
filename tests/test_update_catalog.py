@@ -40,10 +40,10 @@ class UpdaterTest(unittest.TestCase):
     def test_initial_catalog_schema(self):
         u.validate_catalog(self.catalog, self.schema)
         self.assertEqual(188,len(self.catalog['channels']))
-        self.assertEqual(33,sum(c['enabled'] for c in self.catalog['channels']))
+        self.assertEqual(39,sum(c['enabled'] for c in self.catalog['channels']))
 
     def test_approved_scope_count(self):
-        self.assertEqual(33,len(self.policy['channels']))
+        self.assertEqual(39,len(self.policy['channels']))
         self.assertEqual({c['id'] for c in self.catalog['channels'] if c['enabled']}, {c['localId'] for c in self.policy['channels']})
 
     def test_parser_quality_suffix(self):
@@ -305,6 +305,38 @@ class UpdaterTest(unittest.TestCase):
         result=u.probe_hls(self.cat['channels'][0]['primaryUrl'],self.rule,fail,lambda _:None)
         self.assertIn('errno101',result['reason'])
         self.assertNotIn('secret-url-token',result['reason'])
+
+
+    def test_reviewed_six_channel_expansion(self):
+        names={'TV4','Ekotürk','Powerturk TV','Cine 1','Kanal 15','France 24 English'}
+        rows=[c for c in self.catalog['channels'] if c['name'] in names]
+        self.assertEqual(6,len(rows))
+        self.assertTrue(all(c['enabled'] and c['status']=='verified' for c in rows))
+
+    def test_cine1_scope_not_entire_memfs_directory(self):
+        r=next(r for r in self.policy['channels'] if r['name']=='Cine 1')
+        self.assertTrue(u.allowed_candidate(r['approvedUrls'][0],r))
+        self.assertFalse(u.allowed_candidate('https://canliyayin.cine1.com.tr/memfs/other-channel.m3u8',r))
+
+    def test_france24_english_not_french(self):
+        r=next(r for r in self.policy['channels'] if r['name']=='France 24 English')
+        for url in r['approvedUrls']:
+            self.assertTrue(u.allowed_candidate(url,r))
+            self.assertFalse(u.allowed_candidate(url.replace('F24_EN','F24_FR'),r))
+
+    def test_powerturk_not_other_power_channels(self):
+        r=next(r for r in self.policy['channels'] if r['name']=='Powerturk TV')
+        self.assertFalse(u.allowed_candidate(r['approvedUrls'][0].replace('/powerturkTV/','/powerTV/'),r))
+
+    def test_new_scopes_reject_auth_query(self):
+        for r in self.policy['channels'][-6:]:
+            self.assertTrue(all(u.allowed_candidate(url,r) for url in r['approvedUrls']))
+            self.assertFalse(u.allowed_candidate(r['approvedUrls'][0]+'?token=example',r))
+
+    def test_passive_channels_still_never_auto_enabled(self):
+        result,report=u.update(self.catalog,self.policy,[],self.ok,'2026-12-05T22:00:00Z')
+        self.assertEqual(149,sum(not c['enabled'] for c in result['channels']))
+        self.assertEqual([(c['id'],c['enabled']) for c in self.catalog['channels']],[(c['id'],c['enabled']) for c in result['channels']])
 
 
 if __name__=='__main__':
