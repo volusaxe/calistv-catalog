@@ -12,9 +12,9 @@ Bu depo, Çalış TV'nin sürümlü kanal JSON'unu ve zamanlanmış bakım işin
 
 ## Otomasyon kapsamı
 
-Her 6 saatte bir iptv-org Türkçe M3U listesi alınır. Mevcut yerel kanal kimlikleri/numaraları korunur. Başlangıç kataloğu: 188 kanal, 33 aktif, 37 birincil/yedek URL. Pasif 155 kanal ve yeni bilinmeyen kanallar kendiliğinden etkinleştirilmez.
+Her 6 saatte bir iptv-org Türkçe M3U listesi alınır. Mevcut yerel kanal kimlikleri/numaraları korunur. İncelenmiş katalog sürümü 1796456903: 188 kanal, 39 aktif olarak hazırlanmış kayıt, 44 birincil/yedek URL. Önceki 33 aktif kaydın kaynakları aynen korunmuştur. TV4, Ekotürk, PowerTürk TV (katalog adı: Powerturk TV), Cine 1, Kanal 15 ve France 24 English, 5 Aralık 2026 UTC tarihli iki turlu manifest/medya/canlı ilerleme ve kaynak-kökeni incelemesiyle manuel kapsam genişletmesine alınmıştır. Pasif 149 kanal ve yeni bilinmeyen kanallar kendiliğinden etkinleştirilmez. Bu dosyanın yerelde hazırlanması uzak depoda yayımlandığını veya TV’ye uygulandığını kanıtlamaz.
 
-`policy.json`, 33 mevcut aktif kanal için önceden kaynak kökeni incelenmiş **kanala özel** HTTPS origin/path kapsamlarını içerir. Upstream tvg-id bu yerel kimliğe eşlenir. Bu kapsam içindeki yeni HLS adresi iki ayrı manifest→medya→canlı ilerleme kontrolünden geçerse eklenebilir. Bilinen kanalın ana kaynağı başarısız ve izinli alternatif iki kontrolü de geçiyorsa alternatif öne alınabilir. Başarısız veya listeden kaybolmuş mevcut adresler otomatik silinmez.
+`policy.json`, 39 incelenmiş aktif kanal için önceden kaynak kökeni incelenmiş **kanala özel** HTTPS origin/path kapsamlarını içerir. Upstream tvg-id bu yerel kimliğe eşlenir. Bu kapsam içindeki yeni HLS adresi iki ayrı manifest→medya→canlı ilerleme kontrolünden geçerse eklenebilir. Bilinen kanalın ana kaynağı başarısız ve izinli alternatif iki kontrolü de geçiyorsa alternatif öne alınabilir. Başarısız veya listeden kaybolmuş mevcut adresler otomatik silinmez.
 
 - Bilinmeyen kimlik, yeni origin, kapsam dışı yol ve özel Referer/User-Agent isteyen kaynak inceleme raporuna ayrılır.
 - Path kapsamları CDN genelinde wildcard değildir; kanala özel dizinle sınırlıdır. Kanal başına tahsisli TRT hostlarında root kapsamı kullanılabilir. Bloomberg Europe için yalnız tam `eu.m3u8` yolu izinlidir; US/bölgesel feed'e otomatik dönüşmez.
@@ -23,6 +23,14 @@ Her 6 saatte bir iptv-org Türkçe M3U listesi alınır. Mevcut yerel kanal kiml
 - Testi geçen her URL bağımsız yedek sayılmaz. Aynı hosttaki farklı kalite adresleri aynı sunucu arızasına karşı koruma sağlamaz.
 
 **Yeni köken/kimlik insan incelemesi gerektirir, rutin çalışma için sahibin her seferinde onayı gerekmez.** Kaynak incelemesi tüm yayıncıların yeniden dağıtım iznini veya hukuki uygunluğunu garanti etmez. Paywall/DRM/oturum/erişim koruması aşılmaz.
+
+## Son kapsam genişletmesi
+
+- Cine 1’in eski isim tabanlı kısıt etiketi tek başına ücretli yayın kanıtı değildi. Yalnız güncel resmî sitede açıkça yayımlanan belirli HTTPS canlı kaynak incelendi; başka Cine kayıtları topluca açılmadı. Cine 1 manifest yolu tam eşleşmeyle sınırlıdır.
+- Ekotürk: yayıncı sayfası → yayıncı iframe’i → göreli HLS kaynağı. Kanal 15: yayıncı sayfasının bağlı JS varlığı → kanalın açık embed oynatıcısı → kanala özel CDN yolu. CDN’nin diğer kanal listesi genel yetki kabul edilmedi.
+- France 24 English yalnız İngilizce feed yollarına sınırlandırılmıştır; Fransızca veya başka dil otomatik yedek olamaz. İki URL aynı yayıncı altyapısındadır, bağımsız CDN garantisi değildir.
+- Bu kapsamın 7 adresi üretim otomasyonunun gerçek host/path kurallarıyla da iki ek canlı örnekten geçti. Kısa teknik test; cihazda decode, ayrı ses parçası veya kesintisiz çalışma kanıtı değildir.
+- Süreli oturum/token kaynaklarına genel izin eklenmedi. TV8/Kanal 7 gibi manifesti açılıp medya isteği hata veren kayıtlar etkinleştirilmedi. Sıkıştırma yanıtı nedeniyle test aracının doğrulayamadığı mevcut kaynak yalnız bu nedenle silinmedi.
 
 ## Koruyucu sınırlar
 

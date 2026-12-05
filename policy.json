@@ -1,5 +1,5 @@
 {
-  "policyVersion": 1,
+  "policyVersion": 2,
   "upstream": "https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/tr.m3u",
   "minUpstreamEntries": 100,
   "maxUpstreamEntries": 2000,
@@ -833,6 +833,152 @@
       ],
       "evidencePages": [
         "https://www.turkmenelitv.com/sayfalar/canli-tv"
+      ]
+    },
+    {
+      "localId": "ch-523338c76ca6",
+      "name": "TV4",
+      "directoryId": "TV4.tr",
+      "approvedUrls": [
+        "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://tv4-live.lg.mncdn.com",
+          "pathPrefix": "/tv4_turkmedya/",
+          "exactPathOnly": false,
+          "approvedPath": "/tv4_turkmedya/live.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "tv4-live.lg.mncdn.com"
+      ],
+      "evidencePages": [
+        "https://www.tv4.com.tr/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-14700d3301f6",
+      "name": "Ekotürk",
+      "directoryId": "Ekoturk.tr",
+      "approvedUrls": [
+        "https://cdn.ekoturk.net/hls/master.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://cdn.ekoturk.net",
+          "pathPrefix": "/hls/",
+          "exactPathOnly": false,
+          "approvedPath": "/hls/master.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "cdn.ekoturk.net"
+      ],
+      "evidencePages": [
+        "https://www.ekoturk.com/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-79269a88279d",
+      "name": "Powerturk TV",
+      "directoryId": "PowerTurkTV.tr",
+      "approvedUrls": [
+        "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://livetv.powerapp.com.tr",
+          "pathPrefix": "/powerturkTV/powerturkhd.smil/",
+          "exactPathOnly": false,
+          "approvedPath": "/powerturkTV/powerturkhd.smil/playlist.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "livetv.powerapp.com.tr"
+      ],
+      "evidencePages": [
+        "https://www.powerapp.com.tr/powerturk/"
+      ]
+    },
+    {
+      "localId": "ch-4a2a94cb5f77",
+      "name": "Cine 1",
+      "directoryId": "Cine1.tr",
+      "approvedUrls": [
+        "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://canliyayin.cine1.com.tr",
+          "pathPrefix": "/memfs/",
+          "exactPathOnly": true,
+          "approvedPath": "/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "canliyayin.cine1.com.tr"
+      ],
+      "evidencePages": [
+        "https://www.cine1.com.tr/"
+      ]
+    },
+    {
+      "localId": "ch-a82ad1ef3106",
+      "name": "Kanal 15",
+      "directoryId": "Kanal15.tr",
+      "approvedUrls": [
+        "https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://live.artidijitalmedya.com",
+          "pathPrefix": "/artidijital_kanal15/kanal15/",
+          "exactPathOnly": false,
+          "approvedPath": "/artidijital_kanal15/kanal15/playlist.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "evidencePages": [
+        "https://www.kanal15.com.tr/"
+      ]
+    },
+    {
+      "localId": "ch-0b0c6fe7f0bc",
+      "name": "France 24 English",
+      "directoryId": "France24.fr",
+      "approvedUrls": [
+        "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_900.m3u8",
+        "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_900.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://live.france24.com",
+          "pathPrefix": "/hls/live/2037218-b/F24_EN_HI_HLS/",
+          "exactPathOnly": false,
+          "approvedPath": "/hls/live/2037218-b/F24_EN_HI_HLS/master_900.m3u8",
+          "queryValues": {}
+        },
+        {
+          "origin": "https://live.france24.com",
+          "pathPrefix": "/hls/live/2037218/F24_EN_HI_HLS/",
+          "exactPathOnly": false,
+          "approvedPath": "/hls/live/2037218/F24_EN_HI_HLS/master_900.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "live.france24.com"
+      ],
+      "evidencePages": [
+        "https://www.france24.com/en/live"
       ]
     }
   ],

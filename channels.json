@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1796456902,
-  "generatedAt": "2026-12-05T07:48:22.442532Z",
+  "catalogVersion": 1796456903,
+  "generatedAt": "2026-12-05T21:50:40.322847+00:00",
   "sourceDocument": "turkiye-tv-kanallari.txt",
   "sourceDocumentSha256": "81dc0bfe1ff2c21a8fb2a03081f27b314b63d3cb5ffd0882d12ee64632f72621",
   "inputEntryCount": 212,
@@ -507,13 +507,22 @@
       ],
       "aliases": [],
       "logoUrl": "https://www.tv4.com.tr/assets/img/huaweilogo.png",
-      "primaryUrl": null,
+      "primaryUrl": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8",
       "fallbackUrls": [],
-      "enabled": false,
-      "status": "failed",
+      "enabled": true,
+      "status": "verified",
       "officialWebsite": "https://www.tv4.com.tr/",
-      "verifiedAt": null,
-      "sourceEvidence": [],
+      "verifiedAt": "2026-12-05T21:50:40.322847+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8",
+          "pageUrl": "https://www.tv4.com.tr/canli-yayin",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "b59433986442750a",
+          "note": "Reviewed current publisher source chain and two clear live HLS media/progression samples; not a device endurance or visual-feed acceptance test."
+        }
+      ],
       "logoKind": "publisher_page_logo"
     },
     {
@@ -1091,13 +1100,22 @@
       ],
       "aliases": [],
       "logoUrl": "https://www.ekoturk.com/assets/img/logo/ekoturk-logo-v2.png",
-      "primaryUrl": null,
+      "primaryUrl": "https://cdn.ekoturk.net/hls/master.m3u8",
       "fallbackUrls": [],
-      "enabled": false,
-      "status": "unverified",
+      "enabled": true,
+      "status": "verified",
       "officialWebsite": "https://www.ekoturk.com/",
-      "verifiedAt": null,
-      "sourceEvidence": [],
+      "verifiedAt": "2026-12-05T21:50:40.322847+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://cdn.ekoturk.net/hls/master.m3u8",
+          "pageUrl": "https://www.ekoturk.com/canli-yayin",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "4dcd35fbc4cf0088",
+          "note": "Reviewed current publisher source chain and two clear live HLS media/progression samples; not a device endurance or visual-feed acceptance test."
+        }
+      ],
       "logoKind": "publisher_page_logo"
     },
     {
@@ -1995,13 +2013,22 @@
         "Power Türk TV"
       ],
       "logoUrl": "https://cdn.powergroup.com.tr/powerapp/app_icons/powerapp-logo-v2.png?v=63",
-      "primaryUrl": null,
+      "primaryUrl": "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8",
       "fallbackUrls": [],
-      "enabled": false,
-      "status": "unverified",
+      "enabled": true,
+      "status": "verified",
       "officialWebsite": "https://www.powerapp.com.tr/powerturk/",
-      "verifiedAt": null,
-      "sourceEvidence": [],
+      "verifiedAt": "2026-12-05T21:50:40.322847+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8",
+          "pageUrl": "https://www.powerapp.com.tr/powerturk/",
+          "basis": "broadcaster_domain",
+          "protocol": "hls",
+          "testId": "3a1a474a44ffd17b",
+          "note": "Reviewed current publisher source chain and two clear live HLS media/progression samples; not a device endurance or visual-feed acceptance test."
+        }
+      ],
       "logoKind": "publisher_page_logo"
     },
     {
@@ -2495,13 +2522,22 @@
       ],
       "aliases": [],
       "logoUrl": "https://www.cine1.com.tr/img/cine1loogo.png",
-      "primaryUrl": null,
+      "primaryUrl": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8",
       "fallbackUrls": [],
-      "enabled": false,
-      "status": "restricted",
+      "enabled": true,
+      "status": "verified",
       "officialWebsite": "https://www.cine1.com.tr/",
-      "verifiedAt": null,
-      "sourceEvidence": [],
+      "verifiedAt": "2026-12-05T21:50:40.322847+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8",
+          "pageUrl": "https://www.cine1.com.tr/",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "b3368bd39c3d9ec1",
+          "note": "Reviewed current publisher source chain and two clear live HLS media/progression samples; not a device endurance or visual-feed acceptance test."
+        }
+      ],
       "logoKind": "image_response"
     },
     {
@@ -2750,13 +2786,22 @@
       ],
       "aliases": [],
       "logoUrl": "https://kanal15.com.tr/favicon.png",
-      "primaryUrl": null,
+      "primaryUrl": "https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8",
       "fallbackUrls": [],
-      "enabled": false,
-      "status": "unverified",
+      "enabled": true,
+      "status": "verified",
       "officialWebsite": "https://www.kanal15.com.tr/",
-      "verifiedAt": null,
-      "sourceEvidence": [],
+      "verifiedAt": "2026-12-05T21:50:40.322847+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8",
+          "pageUrl": "https://www.kanal15.com.tr/",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "1f5cf4f2f922c5ac",
+          "note": "Reviewed current publisher source chain and two clear live HLS media/progression samples; not a device endurance or visual-feed acceptance test."
+        }
+      ],
       "logoKind": "publisher_site_icon"
     },
     {
@@ -3426,13 +3471,32 @@
       ],
       "aliases": [],
       "logoUrl": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
-      "primaryUrl": null,
-      "fallbackUrls": [],
-      "enabled": false,
-      "status": "unverified",
+      "primaryUrl": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_900.m3u8",
+      "fallbackUrls": [
+        "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_900.m3u8"
+      ],
+      "enabled": true,
+      "status": "verified",
       "officialWebsite": "https://www.france24.com/en/live",
-      "verifiedAt": null,
-      "sourceEvidence": [],
+      "verifiedAt": "2026-12-05T21:50:40.322847+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_900.m3u8",
+          "pageUrl": "https://www.france24.com/en/live",
+          "basis": "broadcaster_domain",
+          "protocol": "hls",
+          "testId": "f0d26ff2f0a6e15d",
+          "note": "Reviewed current publisher source chain and two clear live HLS media/progression samples; not a device endurance or visual-feed acceptance test."
+        },
+        {
+          "url": "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_900.m3u8",
+          "pageUrl": "https://www.france24.com/en/live",
+          "basis": "broadcaster_domain",
+          "protocol": "hls",
+          "testId": "0a549d031f9d7888",
+          "note": "Reviewed current publisher source chain and two clear live HLS media/progression samples; not a device endurance or visual-feed acceptance test."
+        }
+      ],
       "logoKind": "image_response"
     },
     {
