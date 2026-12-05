@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-05T12:13:28.188963Z",
+  "checkedAt": "2026-12-05T20:42:12.703643Z",
   "status": "kept_last_good",
   "upstreamEntries": 220,
   "probedSources": 35,
-  "passedTwoSamples": 33,
+  "passedTwoSamples": 34,
   "changesApplied": 0,
   "lastAcceptedUpstreamEntries": 220,
   "catalogVersion": 1796456902
