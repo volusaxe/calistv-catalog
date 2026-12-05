@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CalisTV Channel Catalogue v1",
+  "type": "object",
+  "required": ["schemaVersion", "catalogVersion", "generatedAt", "channels"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "catalogVersion": {"type": "integer", "minimum": 1},
+    "generatedAt": {"type": "string", "format": "date-time"},
+    "sourceDocument": {"type": "string"},
+    "sourceDocumentSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "inputEntryCount": {"type": "integer", "minimum": 1},
+    "uniqueChannelCount": {"type": "integer", "minimum": 1},
+    "channels": {"type": "array", "minItems": 1, "maxItems": 5000, "items": {"$ref": "#/$defs/channel"}}
+  },
+  "$defs": {
+    "httpsUrl": {"type": "string", "maxLength": 4096, "pattern": "^https://", "format": "uri"},
+    "nullableUrl": {"anyOf": [{"$ref": "#/$defs/httpsUrl"}, {"type": "null"}]},
+    "channel": {
+      "type": "object",
+      "required": ["id", "number", "name", "category", "logoUrl", "primaryUrl", "fallbackUrls", "enabled", "status"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,79}$"},
+        "number": {"type": "integer", "minimum": 1, "maximum": 9999},
+        "name": {"type": "string", "minLength": 1, "maxLength": 160},
+        "category": {"type": "string", "minLength": 1, "maxLength": 160},
+        "categories": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "aliases": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "logoUrl": {"$ref": "#/$defs/nullableUrl"},
+        "logoKind": {"type": "string"},
+        "primaryUrl": {"$ref": "#/$defs/nullableUrl"},
+        "fallbackUrls": {"type": "array", "maxItems": 8, "uniqueItems": true, "items": {"$ref": "#/$defs/httpsUrl"}},
+        "enabled": {"type": "boolean"},
+        "status": {"enum": ["verified", "restricted", "unverified", "failed", "unavailable"]},
+        "officialWebsite": {"type": ["string", "null"]},
+        "verifiedAt": {"anyOf": [{"type": "string", "format": "date-time"}, {"type": "null"}]},
+        "sourceEvidence": {"type": "array", "items": {"type": "object", "required": ["url", "pageUrl", "basis", "protocol", "testId"]}}
+      },
+      "allOf": [
+        {"if": {"properties": {"enabled": {"const": true}}}, "then": {"properties": {"primaryUrl": {"$ref": "#/$defs/httpsUrl"}, "status": {"const": "verified"}}}},
+        {"if": {"properties": {"enabled": {"const": false}}}, "then": {"properties": {"primaryUrl": {"type": "null"}, "fallbackUrls": {"maxItems": 0}, "status": {"not": {"const": "verified"}}}}}
+      ]
+    }
+  }
+}

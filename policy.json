@@ -1,0 +1,840 @@
+{
+  "policyVersion": 1,
+  "upstream": "https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/tr.m3u",
+  "minUpstreamEntries": 100,
+  "maxUpstreamEntries": 2000,
+  "maxUpstreamDropFraction": 0.35,
+  "maxChangedChannelsPerRun": 8,
+  "maxNewSourcesPerRun": 12,
+  "maxSourcesPerChannel": 4,
+  "channels": [
+    {
+      "localId": "ch-03efe7f071c6",
+      "name": "TRT 1",
+      "directoryId": "TRT1.tr",
+      "approvedUrls": [
+        "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+        "https://trt.daioncdn.net/trt-1/master.m3u8?app=clean",
+        "https://tv-trt1-dash.medya.trt.com.tr/master.mpd"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://tv-trt1.medya.trt.com.tr",
+          "pathPrefix": "/",
+          "exactPathOnly": false,
+          "approvedPath": "/master.m3u8",
+          "queryValues": {}
+        },
+        {
+          "origin": "https://trt.daioncdn.net",
+          "pathPrefix": "/trt-1/",
+          "exactPathOnly": false,
+          "approvedPath": "/trt-1/master.m3u8",
+          "queryValues": {
+            "app": [
+              "clean"
+            ]
+          }
+        },
+        {
+          "origin": "https://tv-trt1-dash.medya.trt.com.tr",
+          "pathPrefix": "/",
+          "exactPathOnly": true,
+          "approvedPath": "/master.mpd",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "trt.daioncdn.net",
+        "tv-trt1-dash.medya.trt.com.tr",
+        "tv-trt1.medya.trt.com.tr"
+      ],
+      "evidencePages": [
+        "https://www.trtbelgesel.com.tr/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-756636c7f433",
+      "name": "Kanal D",
+      "directoryId": "KanalD.tr",
+      "approvedUrls": [
+        "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
+        "https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://demiroren.daioncdn.net",
+          "pathPrefix": "/kanald/",
+          "exactPathOnly": false,
+          "approvedPath": "/kanald/kanald.m3u8",
+          "queryValues": {
+            "app": [
+              "kanald_web"
+            ],
+            "ce": [
+              "3"
+            ]
+          }
+        },
+        {
+          "origin": "https://kdlive.duhnet.tv",
+          "pathPrefix": "/S2/HLS_LIVE/kanalddainp/",
+          "exactPathOnly": false,
+          "approvedPath": "/S2/HLS_LIVE/kanalddainp/playlist.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "demiroren-live.daioncdn.net",
+        "demiroren.daioncdn.net",
+        "kdlive.duhnet.tv"
+      ],
+      "evidencePages": [
+        "https://www.kanald.com.tr/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-db9f315e07a9",
+      "name": "tv2",
+      "directoryId": "tv2.tr",
+      "approvedUrls": [
+        "https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://demiroren.daioncdn.net",
+          "pathPrefix": "/teve2/",
+          "exactPathOnly": false,
+          "approvedPath": "/teve2/teve2.m3u8",
+          "queryValues": {
+            "ce": [
+              "3"
+            ],
+            "app": [
+              "6aab838a-437e-4a1b-bbd0-e30f79cdbbbd"
+            ]
+          }
+        }
+      ],
+      "mediaHosts": [
+        "demiroren-live.daioncdn.net",
+        "demiroren.daioncdn.net"
+      ],
+      "evidencePages": [
+        "https://www.tv2.com.tr/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-3fda1021173e",
+      "name": "TRT Avaz",
+      "directoryId": "TRTAvaz.tr",
+      "approvedUrls": [
+        "https://tv-trtavaz.medya.trt.com.tr/master.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://tv-trtavaz.medya.trt.com.tr",
+          "pathPrefix": "/",
+          "exactPathOnly": false,
+          "approvedPath": "/master.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "tv-trtavaz.medya.trt.com.tr"
+      ],
+      "evidencePages": [
+        "https://www.trtbelgesel.com.tr/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-a7ec9ee1a55b",
+      "name": "TRT Türk",
+      "directoryId": "TRTTurk.tr",
+      "approvedUrls": [
+        "https://tv-trtturk.medya.trt.com.tr/master.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://tv-trtturk.medya.trt.com.tr",
+          "pathPrefix": "/",
+          "exactPathOnly": false,
+          "approvedPath": "/master.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "tv-trtturk.medya.trt.com.tr"
+      ],
+      "evidencePages": [
+        "https://www.trtbelgesel.com.tr/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-d062573dfc8b",
+      "name": "TRT Kurdî",
+      "directoryId": "TRTKurdi.tr",
+      "approvedUrls": [
+        "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://tv-trtkurdi.medya.trt.com.tr",
+          "pathPrefix": "/",
+          "exactPathOnly": false,
+          "approvedPath": "/master.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "tv-trtkurdi.medya.trt.com.tr"
+      ],
+      "evidencePages": [
+        "https://www.trtbelgesel.com.tr/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-6196aeefd7dd",
+      "name": "TRT Arabi",
+      "directoryId": "TRTArabi.tr",
+      "approvedUrls": [
+        "https://tv-trtarabi.medya.trt.com.tr/master.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://tv-trtarabi.medya.trt.com.tr",
+          "pathPrefix": "/",
+          "exactPathOnly": false,
+          "approvedPath": "/master.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "tv-trtarabi.medya.trt.com.tr"
+      ],
+      "evidencePages": [
+        "https://www.trtarabi.com/"
+      ]
+    },
+    {
+      "localId": "ch-07664a566d36",
+      "name": "TRT World",
+      "directoryId": "TRTWorld.tr",
+      "approvedUrls": [
+        "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+        "https://tv-trtworld-dash.medya.trt.com.tr/master.mpd"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://tv-trtworld.medya.trt.com.tr",
+          "pathPrefix": "/",
+          "exactPathOnly": false,
+          "approvedPath": "/master.m3u8",
+          "queryValues": {}
+        },
+        {
+          "origin": "https://tv-trtworld-dash.medya.trt.com.tr",
+          "pathPrefix": "/",
+          "exactPathOnly": true,
+          "approvedPath": "/master.mpd",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "tv-trtworld-dash.medya.trt.com.tr",
+        "tv-trtworld.medya.trt.com.tr"
+      ],
+      "evidencePages": [
+        "https://www.trtbelgesel.com.tr/canli-yayin",
+        "https://www.trtworld.com/live/69a2a1d4e4ba8e89ecd092dc/#6b13ba250956bf27eb3cb731"
+      ]
+    },
+    {
+      "localId": "ch-1bcb43e048fb",
+      "name": "TRT Genç",
+      "directoryId": "TRTGenc.tr",
+      "approvedUrls": [
+        "https://tv-trtgenc.medya.trt.com.tr/master.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://tv-trtgenc.medya.trt.com.tr",
+          "pathPrefix": "/",
+          "exactPathOnly": false,
+          "approvedPath": "/master.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "tv-trtgenc.medya.trt.com.tr"
+      ],
+      "evidencePages": [
+        "https://www.trtbelgesel.com.tr/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-835b7914f79d",
+      "name": "360 TV",
+      "directoryId": "360.tr",
+      "approvedUrls": [
+        "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://360tv-live.lg.mncdn.com",
+          "pathPrefix": "/tv360_turkmedya/",
+          "exactPathOnly": false,
+          "approvedPath": "/tv360_turkmedya/live.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "360tv-live.lg.mncdn.com"
+      ],
+      "evidencePages": [
+        "https://www.tv360.com.tr/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-b44f358069c7",
+      "name": "Kanal Fırat",
+      "directoryId": "KanalFirat.tr",
+      "approvedUrls": [
+        "https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://live.artidijitalmedya.com",
+          "pathPrefix": "/artidijital_kanalfirat/kanalfirat/",
+          "exactPathOnly": false,
+          "approvedPath": "/artidijital_kanalfirat/kanalfirat/playlist.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "evidencePages": [
+        "https://www.artidijitalmedya.com/embed/tv/kanalfirat/"
+      ]
+    },
+    {
+      "localId": "ch-0647be950df7",
+      "name": "tabii TV",
+      "directoryId": null,
+      "approvedUrls": [
+        "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://ceokzokgtd.erbvr.com",
+          "pathPrefix": "/tabiitv/",
+          "exactPathOnly": false,
+          "approvedPath": "/tabiitv/tabiitv.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "ceokzokgtd.erbvr.com",
+        "ceokzokgtd.fdc.ercdn.net"
+      ],
+      "evidencePages": [
+        "https://www.trtbelgesel.com.tr/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-7e73ac5d89d8",
+      "name": "TRT Haber",
+      "directoryId": "TRTHaber.tr",
+      "approvedUrls": [
+        "https://tv-trthaber.medya.trt.com.tr/master.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://tv-trthaber.medya.trt.com.tr",
+          "pathPrefix": "/",
+          "exactPathOnly": false,
+          "approvedPath": "/master.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "tv-trthaber.medya.trt.com.tr"
+      ],
+      "evidencePages": [
+        "https://www.trthaber.com/canli-yayin-izle.html"
+      ]
+    },
+    {
+      "localId": "ch-342e8f6652e9",
+      "name": "TGRT Haber",
+      "directoryId": "TGRTHaber.tr",
+      "approvedUrls": [
+        "https://canli.tgrthaber.com/tgrt.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://canli.tgrthaber.com",
+          "pathPrefix": "/",
+          "exactPathOnly": false,
+          "approvedPath": "/tgrt.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "canli.tgrthaber.com"
+      ],
+      "evidencePages": [
+        "https://www.tgrthaber.com/canli"
+      ]
+    },
+    {
+      "localId": "ch-3eab64ad7566",
+      "name": "TVNET",
+      "directoryId": "TVNET.tr",
+      "approvedUrls": [
+        "https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://tvnet-live.lg.mncdn.com",
+          "pathPrefix": "/tvnet-live/tvnet/",
+          "exactPathOnly": false,
+          "approvedPath": "/tvnet-live/tvnet/playlist.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "tvnet-live.lg.mncdn.com"
+      ],
+      "evidencePages": [
+        "https://www.tvnet.com.tr/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-8e63e7653725",
+      "name": "24 TV",
+      "directoryId": "24TV.tr",
+      "approvedUrls": [
+        "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://kanal24-live.lg.mncdn.com",
+          "pathPrefix": "/kanal24_turkmedya/",
+          "exactPathOnly": false,
+          "approvedPath": "/kanal24_turkmedya/live.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "kanal24-live.lg.mncdn.com"
+      ],
+      "evidencePages": [
+        "https://www.yirmidort.tv/televizyon/canli-yayin/"
+      ]
+    },
+    {
+      "localId": "ch-9f8327fbfa8f",
+      "name": "Meltem TV",
+      "directoryId": "MeltemTV.tr",
+      "approvedUrls": [
+        "https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://vhxyrsly.rocketcdn.com",
+          "pathPrefix": "/meltemtv/",
+          "exactPathOnly": false,
+          "approvedPath": "/meltemtv/playlist.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "vhxyrsly.rocketcdn.com"
+      ],
+      "evidencePages": [
+        "http://www.meltemtv.com.tr/"
+      ]
+    },
+    {
+      "localId": "ch-2a4d543c4d8b",
+      "name": "GZT TV",
+      "directoryId": "GZT.tr",
+      "approvedUrls": [
+        "https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://gzttv-live.lg.mncdn.com",
+          "pathPrefix": "/gzttv-live/gzttv/",
+          "exactPathOnly": false,
+          "approvedPath": "/gzttv-live/gzttv/playlist.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "gzttv-live.lg.mncdn.com"
+      ],
+      "evidencePages": [
+        "https://www.gzt.com/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-00bc58fb9f94",
+      "name": "KONTV",
+      "directoryId": "KonTV.tr",
+      "approvedUrls": [
+        "https://canli.kontv.com.tr/live/kontv.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://canli.kontv.com.tr",
+          "pathPrefix": "/live/",
+          "exactPathOnly": false,
+          "approvedPath": "/live/kontv.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "canli.kontv.com.tr"
+      ],
+      "evidencePages": [
+        "https://kontv.tr/canli.html"
+      ]
+    },
+    {
+      "localId": "ch-1e26535fff50",
+      "name": "TH Türk Haber",
+      "directoryId": "TurkHaberTV.tr",
+      "approvedUrls": [
+        "https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://edge.taksimbilisim.com",
+          "pathPrefix": "/turkhaber/bant1/",
+          "exactPathOnly": false,
+          "approvedPath": "/turkhaber/bant1/playlist.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "edge.taksimbilisim.com",
+        "edge2.taksimbilisim.com"
+      ],
+      "evidencePages": [
+        "https://player.socialsmart.tv/turkhaber"
+      ]
+    },
+    {
+      "localId": "ch-8535807dfbaf",
+      "name": "AS TV",
+      "directoryId": "ASTV.tr",
+      "approvedUrls": [
+        "https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://live.artidijitalmedya.com",
+          "pathPrefix": "/artidijital_astv/astv/",
+          "exactPathOnly": false,
+          "approvedPath": "/artidijital_astv/astv/playlist.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "evidencePages": [
+        "https://www.artidijitalmedya.com/embed/tv/astv/"
+      ]
+    },
+    {
+      "localId": "ch-aff975eede19",
+      "name": "HT Spor",
+      "directoryId": "HTSporTV.tr",
+      "approvedUrls": [
+        "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://ciner.daioncdn.net",
+          "pathPrefix": "/ht-spor/",
+          "exactPathOnly": false,
+          "approvedPath": "/ht-spor/ht-spor.m3u8",
+          "queryValues": {
+            "app": [
+              "web"
+            ]
+          }
+        }
+      ],
+      "mediaHosts": [
+        "ciner-live.daioncdn.net",
+        "ciner.daioncdn.net"
+      ],
+      "evidencePages": [
+        "https://www.htspor.com/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-7637a9373651",
+      "name": "TRT Müzik",
+      "directoryId": "TRTMuzik.tr",
+      "approvedUrls": [
+        "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://tv-trtmuzik.medya.trt.com.tr",
+          "pathPrefix": "/",
+          "exactPathOnly": false,
+          "approvedPath": "/master.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "tv-trtmuzik.medya.trt.com.tr"
+      ],
+      "evidencePages": [
+        "https://www.trtbelgesel.com.tr/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-06a3952a8262",
+      "name": "TRT Çocuk",
+      "directoryId": "TRTCocuk.tr",
+      "approvedUrls": [
+        "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://tv-trtcocuk.medya.trt.com.tr",
+          "pathPrefix": "/",
+          "exactPathOnly": false,
+          "approvedPath": "/master.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "tv-trtcocuk.medya.trt.com.tr"
+      ],
+      "evidencePages": [
+        "https://www.trtcocuk.net.tr/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-765d9fe3beeb",
+      "name": "Kanal V",
+      "directoryId": "KanalV.tr",
+      "approvedUrls": [
+        "https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://live.artidijitalmedya.com",
+          "pathPrefix": "/artidijital_kanalv/kanalv/",
+          "exactPathOnly": false,
+          "approvedPath": "/artidijital_kanalv/kanalv/playlist.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "live.artidijitalmedya.com"
+      ],
+      "evidencePages": [
+        "https://www.artidijitalmedya.com/embed/tv/kanalv/"
+      ]
+    },
+    {
+      "localId": "ch-7c6674fda7af",
+      "name": "Kocaeli TV",
+      "directoryId": "KocaeliTV.tr",
+      "approvedUrls": [
+        "https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://edge.taksimbilisim.com",
+          "pathPrefix": "/kocaelitv/bant1/",
+          "exactPathOnly": false,
+          "approvedPath": "/kocaelitv/bant1/playlist.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "edge.taksimbilisim.com",
+        "edge2.taksimbilisim.com"
+      ],
+      "evidencePages": [
+        "https://player.taksimbilisim.com/kocaelitv?ayarlar=uniform"
+      ]
+    },
+    {
+      "localId": "ch-3600ffcf5fab",
+      "name": "Bir TV",
+      "directoryId": "BirTV.tr",
+      "approvedUrls": [
+        "https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://edge.taksimbilisim.com",
+          "pathPrefix": "/birtv/bant1/",
+          "exactPathOnly": false,
+          "approvedPath": "/birtv/bant1/playlist.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "edge.taksimbilisim.com",
+        "edge2.taksimbilisim.com"
+      ],
+      "evidencePages": [
+        "https://player.taksimbilisim.com/birtv"
+      ]
+    },
+    {
+      "localId": "ch-b1355302d426",
+      "name": "Bi Kanal TV",
+      "directoryId": "BiKanal.tr",
+      "approvedUrls": [
+        "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://bikanal-live.ercdn.net",
+          "pathPrefix": "/bikanal/",
+          "exactPathOnly": false,
+          "approvedPath": "/bikanal/bikanal.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "bikanal-live.ercdn.net"
+      ],
+      "evidencePages": [
+        "https://www.bikanal.com/canli-yayin"
+      ]
+    },
+    {
+      "localId": "ch-c7db7904d70f",
+      "name": "Edessa TV",
+      "directoryId": "EdessaTV.tr",
+      "approvedUrls": [
+        "https://canli.edessatv.com/hls/stream.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://canli.edessatv.com",
+          "pathPrefix": "/hls/",
+          "exactPathOnly": false,
+          "approvedPath": "/hls/stream.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "canli.edessatv.com"
+      ],
+      "evidencePages": [
+        "http://www.edessatv.com/"
+      ]
+    },
+    {
+      "localId": "ch-8fddfe2901e7",
+      "name": "France 24 French",
+      "directoryId": "France24.fr",
+      "approvedUrls": [
+        "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://live.france24.com",
+          "pathPrefix": "/hls/live/2037179/F24_FR_HI_HLS/",
+          "exactPathOnly": false,
+          "approvedPath": "/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "live.france24.com"
+      ],
+      "evidencePages": [
+        "https://www.france24.com/fr/direct"
+      ]
+    },
+    {
+      "localId": "ch-285f2e82fda1",
+      "name": "Al Jazeera Arabic",
+      "directoryId": "AlJazeera.qa",
+      "approvedUrls": [
+        "https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://live-hls-web-aja-gcp.thehlive.com",
+          "pathPrefix": "/AJA/",
+          "exactPathOnly": false,
+          "approvedPath": "/AJA/index.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "live-hls-web-aja-gcp.thehlive.com"
+      ],
+      "evidencePages": [
+        "https://www.aljazeera.net/"
+      ]
+    },
+    {
+      "localId": "ch-0fb9765e58d2",
+      "name": "Bloomberg",
+      "directoryId": "BloombergTV.us",
+      "approvedUrls": [
+        "https://bloomberg.com/media-manifest/streams/eu.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://bloomberg.com",
+          "pathPrefix": "/media-manifest/streams/",
+          "exactPathOnly": true,
+          "approvedPath": "/media-manifest/streams/eu.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "bloomberg.com",
+        "liveprodeuwest.akamaized.net",
+        "www.bloomberg.com"
+      ],
+      "evidencePages": [
+        "https://www.bloomberg.com/live/us/btv"
+      ]
+    },
+    {
+      "localId": "ch-6a4d465a0adb",
+      "name": "Turkmeneli TV",
+      "directoryId": "TurkmeneliTV.iq",
+      "approvedUrls": [
+        "https://stream-135962.castr.net/5ff366a512987e2c0a3dabfe/live_c0fe2ca0d9bf11f18685530ed38e3843/index.m3u8"
+      ],
+      "manifestRules": [
+        {
+          "origin": "https://stream-135962.castr.net",
+          "pathPrefix": "/5ff366a512987e2c0a3dabfe/live_c0fe2ca0d9bf11f18685530ed38e3843/",
+          "exactPathOnly": false,
+          "approvedPath": "/5ff366a512987e2c0a3dabfe/live_c0fe2ca0d9bf11f18685530ed38e3843/index.m3u8",
+          "queryValues": {}
+        }
+      ],
+      "mediaHosts": [
+        "stream-135962.castr.net"
+      ],
+      "evidencePages": [
+        "https://www.turkmenelitv.com/sayfalar/canli-tv"
+      ]
+    }
+  ],
+  "referenceEntryCount": 220
+}

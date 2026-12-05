@@ -1,0 +1,3839 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1796456902,
+  "generatedAt": "2026-12-05T07:48:22.442532Z",
+  "sourceDocument": "turkiye-tv-kanallari.txt",
+  "sourceDocumentSha256": "81dc0bfe1ff2c21a8fb2a03081f27b314b63d3cb5ffd0882d12ee64632f72621",
+  "inputEntryCount": 212,
+  "uniqueChannelCount": 188,
+  "channels": [
+    {
+      "id": "ch-03efe7f071c6",
+      "number": 1,
+      "name": "TRT 1",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://cdn-s.pr.trt.com.tr/trt1/svg/logo-trt1.svg",
+      "primaryUrl": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+      "fallbackUrls": [
+        "https://trt.daioncdn.net/trt-1/master.m3u8?app=clean",
+        "https://tv-trt1-dash.medya.trt.com.tr/master.mpd"
+      ],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.trt1.com.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.388631+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+          "pageUrl": "https://www.trtbelgesel.com.tr/canli-yayin",
+          "basis": "official_live_catalogue",
+          "protocol": "hls",
+          "testId": "382f3ef71ce2b3ef"
+        },
+        {
+          "url": "https://trt.daioncdn.net/trt-1/master.m3u8?app=clean",
+          "pageUrl": "https://www.trtbelgesel.com.tr/canli-yayin",
+          "basis": "official_live_catalogue",
+          "protocol": "hls",
+          "testId": "2eab668b9f91cb77"
+        },
+        {
+          "url": "https://tv-trt1-dash.medya.trt.com.tr/master.mpd",
+          "pageUrl": "https://www.trtbelgesel.com.tr/canli-yayin",
+          "basis": "official_live_catalogue",
+          "protocol": "dash",
+          "testId": "a5ae6a1498b66ce9"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-95162d71c4f6",
+      "number": 2,
+      "name": "ATV",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://iatv.tmgrup.com.tr/site/v2/i/atv-logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.atv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-756636c7f433",
+      "number": 3,
+      "name": "Kanal D",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://static.kanald.com.tr/images/dshorts-header-logo.svg?v=20261127.5",
+      "primaryUrl": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
+      "fallbackUrls": [
+        "https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8"
+      ],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.kanald.com.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.392151+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
+          "pageUrl": "https://www.kanald.com.tr/canli-yayin",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "55f9f69b4ba661ce"
+        },
+        {
+          "url": "https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8",
+          "pageUrl": "https://www.kanald.com.tr/canli-yayin",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "21013629c84a0776"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-63151e0571ae",
+      "number": 4,
+      "name": "Show TV",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.showtv.com.tr/images/common/base/logo.svg",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.showtv.com.tr/canli-yayin",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-a54c41d792b4",
+      "number": 5,
+      "name": "Star TV",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.startv.com.tr/canli-yayin",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-ed5eb9a37e2d",
+      "number": 6,
+      "name": "NOW",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)"
+      ],
+      "aliases": [
+        "NOW (eski FOX)"
+      ],
+      "logoUrl": "https://tpsbayxekmes.merlincdn.net/img/logos/logo.svg",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.nowtv.com.tr",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-3ce2a28066e0",
+      "number": 7,
+      "name": "TV8",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.tv8.com.tr/assets/images/tv8-logo.png?v=20261124.01",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.tv8.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-9289aebc2782",
+      "number": 8,
+      "name": "Kanal 7",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "DİNİ KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://cdn.kanal7.com/kanal7/wp-content/themes/kanal7/v2/images/kanal7-logo.svg",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.kanal7.com/canli-izle",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-f8e16fe2417d",
+      "number": 9,
+      "name": "Beyaz TV",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://beyaztv.com.tr/images/logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://beyaztv.com.tr/canli-yayin",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-ed00e9988422",
+      "number": 10,
+      "name": "TRT 2",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "EĞLENCE / TEMATİK KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.trt2.com.tr/images/logo.svg",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.trt2.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-db9f315e07a9",
+      "number": 11,
+      "name": "tv2",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "EĞLENCE / TEMATİK KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://static.tv2.com.tr/assets/img/tv2-logo.svg?v=1",
+      "primaryUrl": "https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.tv2.com.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.392430+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd",
+          "pageUrl": "https://www.tv2.com.tr/canli-yayin",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "dd47ec0d735d0730"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-3fda1021173e",
+      "number": 12,
+      "name": "TRT Avaz",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [
+        "TRT Avaz (Türk dünyası)"
+      ],
+      "logoUrl": "https://www.trtavaz.com.tr/Content/img/trt-avaz-logo.png",
+      "primaryUrl": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.trtavaz.com.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.392063+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
+          "pageUrl": "https://www.trtbelgesel.com.tr/canli-yayin",
+          "basis": "official_live_catalogue",
+          "protocol": "hls",
+          "testId": "ebb2a91b6622cf16"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-a7ec9ee1a55b",
+      "number": 13,
+      "name": "TRT Türk",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.trtturk.com.tr/public/logo/d60ab555-f948-464a-a139-df5410d2a7b5/trtturk_logo.png",
+      "primaryUrl": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.trtturk.com.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.391957+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
+          "pageUrl": "https://www.trtbelgesel.com.tr/canli-yayin",
+          "basis": "official_live_catalogue",
+          "protocol": "hls",
+          "testId": "90b93207976a2cef"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-d062573dfc8b",
+      "number": 14,
+      "name": "TRT Kurdî",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://trtkurdi.com.tr/public/logo/d60ab555-f948-464a-a139-df5410d2a7b5/kurdi_logo.png",
+      "primaryUrl": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://trtkurdi.com.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.392019+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8",
+          "pageUrl": "https://www.trtbelgesel.com.tr/canli-yayin",
+          "basis": "official_live_catalogue",
+          "protocol": "hls",
+          "testId": "9cb1f87d2d65a54a"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-6196aeefd7dd",
+      "number": 15,
+      "name": "TRT Arabi",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [
+        "TRT Arabi (Arapça)"
+      ],
+      "logoUrl": "https://www.trtarabi.com/favicon/favicon-trt-48.png",
+      "primaryUrl": "https://tv-trtarabi.medya.trt.com.tr/master.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.trtarabi.com/",
+      "verifiedAt": "2026-12-05T07:47:19.392044+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://tv-trtarabi.medya.trt.com.tr/master.m3u8",
+          "pageUrl": "https://www.trtarabi.com/",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "88efd594587d2664"
+        }
+      ],
+      "logoKind": "publisher_site_icon"
+    },
+    {
+      "id": "ch-07664a566d36",
+      "number": 16,
+      "name": "TRT World",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [
+        "TRT World (İngilizce)"
+      ],
+      "logoUrl": "https://www.trtworld.com/favicon/favicon-world-48.png",
+      "primaryUrl": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+      "fallbackUrls": [
+        "https://tv-trtworld-dash.medya.trt.com.tr/master.mpd"
+      ],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.trtworld.com/",
+      "verifiedAt": "2026-12-05T07:47:19.391875+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+          "pageUrl": "https://www.trtworld.com/live/69a2a1d4e4ba8e89ecd092dc/#6b13ba250956bf27eb3cb731",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "90da19c5853c3021"
+        },
+        {
+          "url": "https://tv-trtworld-dash.medya.trt.com.tr/master.mpd",
+          "pageUrl": "https://www.trtbelgesel.com.tr/canli-yayin",
+          "basis": "official_live_catalogue",
+          "protocol": "dash",
+          "testId": "602dc873866cce6c"
+        }
+      ],
+      "logoKind": "publisher_site_icon"
+    },
+    {
+      "id": "ch-2797fc22200f",
+      "number": 17,
+      "name": "TRT 4K",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.trt.net.tr:443/_nuxt/img/tabii_logo.7f719f6.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "http://www.trt.net.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-1bcb43e048fb",
+      "number": 18,
+      "name": "TRT Genç",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://cdn-i.pr.trt.com.tr/trtgenc/images/brand/trt-genc-logo.svg",
+      "primaryUrl": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.trtgenc.com.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.392082+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8",
+          "pageUrl": "https://www.trtbelgesel.com.tr/canli-yayin",
+          "basis": "official_live_catalogue",
+          "protocol": "hls",
+          "testId": "2dc2c13d913fb238"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-835b7914f79d",
+      "number": 19,
+      "name": "360 TV",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.tv360.com.tr/assets/img/favicon.png",
+      "primaryUrl": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.tv360.com.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.392465+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8",
+          "pageUrl": "https://www.tv360.com.tr/canli-yayin",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "c3f913c912da0fe6"
+        }
+      ],
+      "logoKind": "publisher_site_icon"
+    },
+    {
+      "id": "ch-523338c76ca6",
+      "number": 20,
+      "name": "TV4",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "EĞLENCE / TEMATİK KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.tv4.com.tr/assets/img/huaweilogo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.tv4.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-9da88c528cd2",
+      "number": 21,
+      "name": "TMB TV",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "EĞLENCE / TEMATİK KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://tmb.tv/wp-content/themes/techvio/assets/images/logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.tmb.tv/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-b44f358069c7",
+      "number": 22,
+      "name": "Kanal Fırat",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "EĞLENCE / TEMATİK KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.kanalfirat.com.tr/logo.png",
+      "primaryUrl": "https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://kanalfirat.com.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.392542+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8",
+          "pageUrl": "https://www.artidijitalmedya.com/embed/tv/kanalfirat/",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "7d0d5604e27824bb"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-6c805b1b3b87",
+      "number": 23,
+      "name": "TYT Türk",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "EĞLENCE / TEMATİK KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://tytturk.com/uploads/medya/tyt-logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://tytturk.com/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_site_icon"
+    },
+    {
+      "id": "ch-fe6809222269",
+      "number": 24,
+      "name": "CosmoEN",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "EĞLENCE / TEMATİK KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://cosmobluemedia.com/wp-content/uploads/2023/11/cosmobluemedia-logo-250x83.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://cosmobluemedia.com/cosmo-en/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-2c3a4249d770",
+      "number": 25,
+      "name": "A2",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "EĞLENCE / TEMATİK KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.a2tv.com.tr/canli-yayin",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "image_response"
+    },
+    {
+      "id": "ch-26ade6d05183",
+      "number": 26,
+      "name": "VAV TV",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "DİNİ KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://i.tmgrup.com.tr/vavtv/site/v2/c/i/vavtv-logo.svg",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.vavtv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-0647be950df7",
+      "number": 27,
+      "name": "tabii TV",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "EĞLENCE / TEMATİK KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": null,
+      "verifiedAt": "2026-12-05T07:47:19.385256+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
+          "pageUrl": "https://www.trtbelgesel.com.tr/canli-yayin",
+          "basis": "official_live_catalogue",
+          "protocol": "hls",
+          "testId": "a802d4d9f0d7e6c7"
+        }
+      ]
+    },
+    {
+      "id": "ch-b8a942b408d7",
+      "number": 28,
+      "name": "Tivibu Show",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "EĞLENCE / TEMATİK KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-f4600c34b9b8",
+      "number": 29,
+      "name": "TRT Diyanet",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)",
+        "DİNİ KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.diyanet.tv/Diyanet-Theme/images/logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.diyanet.tv/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-6476c39bcb13",
+      "number": 30,
+      "name": "TBMM TV",
+      "category": "GENEL YAYIN KANALLARI (Ulusal)",
+      "categories": [
+        "GENEL YAYIN KANALLARI (Ulusal)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.tbmm.gov.tr/img/tbmm-logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.tbmm.gov.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-cb60e07f84fb",
+      "number": 31,
+      "name": "CNN Türk",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://static.cnnturk.com/redesign/images/logo-cnnturk.svg",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.cnnturk.com/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-3a134e35a637",
+      "number": 32,
+      "name": "Habertürk",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://tv.haberturk.com/images/common/logo/tv-ht-logo.svg",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://tv.haberturk.com/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-cae2a0bbc1f4",
+      "number": 33,
+      "name": "NTV",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://images.ntv.com.tr/images/favicon-96x96.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.ntv.com.tr/canli-yayin/ntv",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_site_icon"
+    },
+    {
+      "id": "ch-8d03bc160684",
+      "number": 34,
+      "name": "A Haber",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://iahbr.tmgrup.com.tr/tmdcore/v1/images/logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.ahaber.com.tr/video/canli-yayin",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-7e73ac5d89d8",
+      "number": 35,
+      "name": "TRT Haber",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://trthaberstatic.cdn.wp.trt.com.tr/static/images/logo.svg",
+      "primaryUrl": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.trthaber.com/",
+      "verifiedAt": "2026-12-05T07:47:19.391399+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
+          "pageUrl": "https://www.trthaber.com/canli-yayin-izle.html",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "d1cf6af9e87cd043"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-f065e60cb9fc",
+      "number": 36,
+      "name": "Bloomberg HT",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.bloomberght.com/images/common/logo/bht-logo-black.svg",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.bloomberght.com/tv",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_site_icon"
+    },
+    {
+      "id": "ch-e7c4364c35f6",
+      "number": 37,
+      "name": "Halk TV",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://halktv.com.tr/canli-yayin",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-342e8f6652e9",
+      "number": 38,
+      "name": "TGRT Haber",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://s.tgrthaber.com/s/i/i-logo-black.svg",
+      "primaryUrl": "https://canli.tgrthaber.com/tgrt.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.tgrthaber.com/canli",
+      "verifiedAt": "2026-12-05T07:47:19.392837+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://canli.tgrthaber.com/tgrt.m3u8",
+          "pageUrl": "https://www.tgrthaber.com/canli",
+          "basis": "broadcaster_domain",
+          "protocol": "hls",
+          "testId": "c4b5c658bc943729"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-3eab64ad7566",
+      "number": 39,
+      "name": "TVNET",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.tvnet.com.tr/img/logo.png",
+      "primaryUrl": "https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.tvnet.com.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.392875+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8",
+          "pageUrl": "https://www.tvnet.com.tr/canli-yayin",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "24a70a4284c4441c"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-559fbcd1321c",
+      "number": 40,
+      "name": "tv100",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.tv100.com/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-29a170a50b9f",
+      "number": 41,
+      "name": "Sözcü TV",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.szctv.com.tr/lib/img/logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.szctv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-52c2a6aeff49",
+      "number": 42,
+      "name": "Haber Global",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.haberglobal.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-9d466b359088",
+      "number": 43,
+      "name": "Ülke TV",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.ulketv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-8e63e7653725",
+      "number": 44,
+      "name": "24 TV",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [
+        "Kanal 24"
+      ],
+      "logoUrl": "https://www.yirmidort.tv/assets/img/logo24.png",
+      "primaryUrl": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.yirmidort.tv/",
+      "verifiedAt": "2026-12-05T07:47:19.392978+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
+          "pageUrl": "https://www.yirmidort.tv/televizyon/canli-yayin/",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "674b03a691d2d6cf"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-fcfe0d792209",
+      "number": 45,
+      "name": "Ekol TV",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.ekoltv.com.tr/canli-yayin",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-754aed54a0be",
+      "number": 46,
+      "name": "Akit TV",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://akittv.com.tr/assets/img/logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.akittv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-5035318dcc20",
+      "number": 47,
+      "name": "CNBC-e",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://s.cnbce.com/dist/images/logo-nav.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://cnbce.com/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "image_response"
+    },
+    {
+      "id": "ch-14700d3301f6",
+      "number": 48,
+      "name": "Ekotürk",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.ekoturk.com/assets/img/logo/ekoturk-logo-v2.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.ekoturk.com/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-badda4a0f283",
+      "number": 49,
+      "name": "A News",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://i.tmgrup.com.tr/anews/site/v2/i/a-news-logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.anews.com.tr/webtv/live-broadcast",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-72c9d9f11d44",
+      "number": 50,
+      "name": "Bengü Türk",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.benguturk.com/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-9f8327fbfa8f",
+      "number": 51,
+      "name": "Meltem TV",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://meltemtv.com.tr/uploads/logo.png",
+      "primaryUrl": "https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "http://www.meltemtv.com.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.393079+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8",
+          "pageUrl": "http://www.meltemtv.com.tr/",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "ba26fd138ced348d"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-4a62cc6ff2b8",
+      "number": 52,
+      "name": "Ulusal Kanal",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.ulusal.com.tr/canli-yayin",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-878624990c88",
+      "number": 53,
+      "name": "KRT TV",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "http://www.krttv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-4374522abd99",
+      "number": 54,
+      "name": "Flash Haber",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://flashhabertv.com/canli-yayin.html",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-404529aadf99",
+      "number": 55,
+      "name": "Lider Haber",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://liderhaber.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-2a4d543c4d8b",
+      "number": 56,
+      "name": "GZT TV",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://assets.gzt.com/gzt/wwwroot/images/2025/logo.svg",
+      "primaryUrl": "https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.gzt.com/",
+      "verifiedAt": "2026-12-05T07:47:19.393152+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8",
+          "pageUrl": "https://www.gzt.com/canli-yayin",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "57c13d2dd9118a23"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-00bc58fb9f94",
+      "number": 57,
+      "name": "KONTV",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI",
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [
+        "Kon TV"
+      ],
+      "logoUrl": "https://kontv.tr/wp-content/uploads/2025/10/KonTV-Logo-Yatay-beyaz.png",
+      "primaryUrl": "https://canli.kontv.com.tr/live/kontv.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "http://www.kontv.com.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.393170+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://canli.kontv.com.tr/live/kontv.m3u8",
+          "pageUrl": "https://kontv.tr/canli.html",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "20b7d8cc5fc9f9c1"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-60289147b3f9",
+      "number": 58,
+      "name": "Bursa TV On6",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-1e26535fff50",
+      "number": 59,
+      "name": "TH Türk Haber",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.turkhabertv.com/wp-content/uploads/2026/10/THTLOGO.webp",
+      "primaryUrl": "https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.turkhabertv.com/",
+      "verifiedAt": "2026-12-05T07:47:19.393210+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8",
+          "pageUrl": "https://player.socialsmart.tv/turkhaber",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "9e91921864c308b8"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-4704cf86a8f1",
+      "number": 60,
+      "name": "Tele1",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://tele1.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-0bce96eaa311",
+      "number": 61,
+      "name": "TV5",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI",
+        "DİNİ KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.tv5.com.tr/canli-yayin",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-62b09d9bcbfe",
+      "number": 62,
+      "name": "A Para",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://i.tmgrup.com.tr/apara/site/v1/i/logo-apara-new.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.apara.com.tr/canli-yayin",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-14ca09e4d324",
+      "number": 63,
+      "name": "Euronews Türkçe",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI",
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://tr.euronews.com/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-8535807dfbaf",
+      "number": 64,
+      "name": "AS TV",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png",
+      "primaryUrl": "https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://astv.com.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.393264+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8",
+          "pageUrl": "https://www.artidijitalmedya.com/embed/tv/astv/",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "013d915dab67dc67"
+        }
+      ],
+      "logoKind": "image_response"
+    },
+    {
+      "id": "ch-46a7eb06a925",
+      "number": 65,
+      "name": "Kanal 3",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI",
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [
+        "Kanal 3 (Afyon)"
+      ],
+      "logoUrl": "https://www.kanal3.com.tr/wp-content/uploads/2024/11/logo-12-2-1.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "http://kanal3.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-ff008729bd08",
+      "number": 66,
+      "name": "TV Kayseri",
+      "category": "HABER KANALLARI",
+      "categories": [
+        "HABER KANALLARI",
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://tvkayseri.com.tr/static/tvkayseri-logo.svg",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://tvkayseri.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-904dc7384d64",
+      "number": 67,
+      "name": "beIN Sports 1",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-24afd320cdb4",
+      "number": 68,
+      "name": "beIN Sports 2",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-ed918630a9be",
+      "number": 69,
+      "name": "beIN Sports 3",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-bed80478808f",
+      "number": 70,
+      "name": "beIN Sports 4",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-2d69d64129f1",
+      "number": 71,
+      "name": "beIN Sports Haber",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://beinsports.com.tr/svg/layout/logo-header.svg",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://beinsports.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-ab5e9663f014",
+      "number": 72,
+      "name": "beIN Sports Max 1",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-928b3126c9c8",
+      "number": 73,
+      "name": "beIN Sports Max 2",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-0b75e5a9c7bf",
+      "number": 74,
+      "name": "TRT Spor",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.trtspor.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-64d46f8aa775",
+      "number": 75,
+      "name": "TRT Spor Yıldız",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [
+        "TRT Spor 2"
+      ],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.trtspor.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-3dfca5310ab5",
+      "number": 76,
+      "name": "A Spor",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://iaspr.tmgrup.com.tr/2026/08/30/1788123212528.png?size=75x87",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.aspor.com.tr/webtv/canli-yayin",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-3991a4ebdd19",
+      "number": 77,
+      "name": "S Sport",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": "https://www.ssport.tv/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-1f14691ea7fd",
+      "number": 78,
+      "name": "S Sport Plus",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-75b7d519c209",
+      "number": 79,
+      "name": "Tivibu Spor",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": "https://www.tivibu.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-7553b15034c0",
+      "number": 80,
+      "name": "Tivibu Spor 2",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": "https://www.tivibu.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-8b73bcf82681",
+      "number": 81,
+      "name": "Tivibu Spor 3",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": "https://www.tivibu.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-1acc4a55d006",
+      "number": 82,
+      "name": "Tivibu Spor 4",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": "https://www.tivibu.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-040161c0265d",
+      "number": 83,
+      "name": "TV8.5",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.tv8bucuk.com/tv8-5-canli-yayin-izle",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-aff975eede19",
+      "number": 84,
+      "name": "HT Spor",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.htspor.com/images/manifest/social-share-logo.png",
+      "primaryUrl": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.htspor.com/canli-yayin",
+      "verifiedAt": "2026-12-05T07:47:19.393341+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web",
+          "pageUrl": "https://www.htspor.com/canli-yayin",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "4655c670a3d5f951"
+        }
+      ],
+      "logoKind": "image_response"
+    },
+    {
+      "id": "ch-e5bef6962f3c",
+      "number": 85,
+      "name": "Sports TV",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "http://www.sportstv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-a0122fc1cc45",
+      "number": 86,
+      "name": "FB TV",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.fenerbahce.org/fbtv/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-9b27ef65fce8",
+      "number": 87,
+      "name": "GS TV",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://galatasaray.com/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-c1050ede6e25",
+      "number": 88,
+      "name": "BJK TV",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-3aa4d85d27f8",
+      "number": 89,
+      "name": "tabii Spor",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-4f7d639400fc",
+      "number": 90,
+      "name": "Eurosport 1",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-84176c70f4ee",
+      "number": 91,
+      "name": "Eurosport 2",
+      "category": "SPOR KANALLARI",
+      "categories": [
+        "SPOR KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-fa4e9e56038b",
+      "number": 92,
+      "name": "Kral Pop TV",
+      "category": "MÜZİK KANALLARI",
+      "categories": [
+        "MÜZİK KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kral-logo-sm.svg",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.kralmuzik.com.tr/tv/kral-pop-tv",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-83101dcf7808",
+      "number": 93,
+      "name": "Dream Türk",
+      "category": "MÜZİK KANALLARI",
+      "categories": [
+        "MÜZİK KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://static.dreamturk.com.tr/assets/dist/images/dream-turk-logoV2.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.dreamturk.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-79269a88279d",
+      "number": 94,
+      "name": "Powerturk TV",
+      "category": "MÜZİK KANALLARI",
+      "categories": [
+        "MÜZİK KANALLARI"
+      ],
+      "aliases": [
+        "Power Türk TV"
+      ],
+      "logoUrl": "https://cdn.powergroup.com.tr/powerapp/app_icons/powerapp-logo-v2.png?v=63",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.powerapp.com.tr/powerturk/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-73a7ee8b51a4",
+      "number": 95,
+      "name": "Number One TV",
+      "category": "MÜZİK KANALLARI",
+      "categories": [
+        "MÜZİK KANALLARI"
+      ],
+      "aliases": [
+        "NR1"
+      ],
+      "logoUrl": "https://www.numberone.com.tr/wp-content/uploads/2021/10/yeni-logonr1.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "http://www.numberone.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-8858b5fc4777",
+      "number": 96,
+      "name": "Number One Turk TV",
+      "category": "MÜZİK KANALLARI",
+      "categories": [
+        "MÜZİK KANALLARI"
+      ],
+      "aliases": [
+        "Number One Türk TV"
+      ],
+      "logoUrl": "https://www.numberone.com.tr/wp-content/uploads/2021/10/yeni-logonr1.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.numberone.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-7637a9373651",
+      "number": 97,
+      "name": "TRT Müzik",
+      "category": "MÜZİK KANALLARI",
+      "categories": [
+        "MÜZİK KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.trtmuzik.net.tr/icons/favicon.ico",
+      "primaryUrl": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.trtmuzik.net.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.391936+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+          "pageUrl": "https://www.trtbelgesel.com.tr/canli-yayin",
+          "basis": "official_live_catalogue",
+          "protocol": "hls",
+          "testId": "218825c8146da73e"
+        }
+      ],
+      "logoKind": "publisher_site_icon"
+    },
+    {
+      "id": "ch-1ca0c2c910ca",
+      "number": 98,
+      "name": "Slow Türk TV",
+      "category": "MÜZİK KANALLARI",
+      "categories": [
+        "MÜZİK KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-35300e32d40e",
+      "number": 99,
+      "name": "Müzik TV",
+      "category": "MÜZİK KANALLARI",
+      "categories": [
+        "MÜZİK KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-5f7fec49ad7b",
+      "number": 100,
+      "name": "Veziroğlu TV",
+      "category": "MÜZİK KANALLARI",
+      "categories": [
+        "MÜZİK KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-06a3952a8262",
+      "number": 101,
+      "name": "TRT Çocuk",
+      "category": "ÇOCUK KANALLARI",
+      "categories": [
+        "ÇOCUK KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://cdn-i.pr.trt.com.tr/trtcocuk/trtcocuk-logo.svg",
+      "primaryUrl": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.trtcocuk.net.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.391797+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+          "pageUrl": "https://www.trtcocuk.net.tr/canli-yayin",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "43d341617f6bb48f"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-445d48f651a3",
+      "number": 102,
+      "name": "Minika Çocuk",
+      "category": "ÇOCUK KANALLARI",
+      "categories": [
+        "ÇOCUK KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://i.tmgrup.com.tr/mnka/cocuk/site/v1/i/favicon.ico",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.minikacocuk.com.tr/canli-yayin",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_site_icon"
+    },
+    {
+      "id": "ch-7e537eb28f24",
+      "number": 103,
+      "name": "Minika Go",
+      "category": "ÇOCUK KANALLARI",
+      "categories": [
+        "ÇOCUK KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://i.tmgrup.com.tr/mnka/go/site/Version1/i/logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.minikago.com.tr/canli-yayin",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-6114e65af0f9",
+      "number": 104,
+      "name": "Cartoon Network",
+      "category": "ÇOCUK KANALLARI",
+      "categories": [
+        "ÇOCUK KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://static-wbd-cdn.wbd.com/warner-bros-discovery-logo-horizontal-white.svg",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "http://www.cartoonnetwork.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-2d8687bc61d5",
+      "number": 105,
+      "name": "Nickelodeon",
+      "category": "ÇOCUK KANALLARI",
+      "categories": [
+        "ÇOCUK KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": "http://www.nickelodeon.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-61e4e3dc697b",
+      "number": 106,
+      "name": "Disney Junior",
+      "category": "ÇOCUK KANALLARI",
+      "categories": [
+        "ÇOCUK KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-07078dc76522",
+      "number": 107,
+      "name": "Kidz TV",
+      "category": "ÇOCUK KANALLARI",
+      "categories": [
+        "ÇOCUK KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-a6a383968416",
+      "number": 108,
+      "name": "TRT Belgesel",
+      "category": "BELGESEL KANALLARI",
+      "categories": [
+        "BELGESEL KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.trtbelgesel.com.tr/images/logo.svg",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.trtbelgesel.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-df2efc88cdfd",
+      "number": 109,
+      "name": "DMAX",
+      "category": "BELGESEL KANALLARI",
+      "categories": [
+        "BELGESEL KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.dmax.com.tr/img/logo.svg",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.dmax.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-4395fb7e4564",
+      "number": 110,
+      "name": "National Geographic",
+      "category": "BELGESEL KANALLARI",
+      "categories": [
+        "BELGESEL KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": "http://www.natgeotv.com/tr",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-96c6f31efd3b",
+      "number": 111,
+      "name": "Discovery Channel",
+      "category": "BELGESEL KANALLARI",
+      "categories": [
+        "BELGESEL KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": "http://www.discoverychannel.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-1797b678cc36",
+      "number": 112,
+      "name": "Animal Planet",
+      "category": "BELGESEL KANALLARI",
+      "categories": [
+        "BELGESEL KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-a35ac6b9df1b",
+      "number": 113,
+      "name": "TGRT Belgesel",
+      "category": "BELGESEL KANALLARI",
+      "categories": [
+        "BELGESEL KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.tgrtbelgesel.com.tr/wp-content/uploads/2021/08/TGRT_Belgesel_Logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.tgrtbelgesel.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-e62b475bef67",
+      "number": 114,
+      "name": "Yaban TV",
+      "category": "BELGESEL KANALLARI",
+      "categories": [
+        "BELGESEL KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.yabantv.com/public/img/ayar/yabantv_logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.yabantv.com/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-0cb7394ab348",
+      "number": 115,
+      "name": "Vahşi Yaşam",
+      "category": "BELGESEL KANALLARI",
+      "categories": [
+        "BELGESEL KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-79b18f994b49",
+      "number": 116,
+      "name": "Sinema TV",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": "http://sinematv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-435f4e5bcc6d",
+      "number": 117,
+      "name": "Sinema Yerli",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": "http://yerli.sinematv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-50259e95addf",
+      "number": 118,
+      "name": "Sinema Aile",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": "http://sinematvaile.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-6956e1dffd68",
+      "number": 119,
+      "name": "FX",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": "https://www.fxturkiye.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-4a2a94cb5f77",
+      "number": 120,
+      "name": "Cine 1",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.cine1.com.tr/img/cine1loogo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": "https://www.cine1.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "image_response"
+    },
+    {
+      "id": "ch-7596f8ece723",
+      "number": 121,
+      "name": "Cine 2",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-cde5b9a9e726",
+      "number": 122,
+      "name": "Cine 3",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-016dfeca53cf",
+      "number": 123,
+      "name": "Cine 4",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-d444b0a403cd",
+      "number": 124,
+      "name": "Cine 5",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": "http://cine5tv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-890fe30687c5",
+      "number": 125,
+      "name": "Cine 6",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-4f5ba10b059d",
+      "number": 126,
+      "name": "Cine 7",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-dde68c797899",
+      "number": 127,
+      "name": "Cine 8",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-d08b0cae0939",
+      "number": 128,
+      "name": "Cine 9",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-5d740b6c3c3f",
+      "number": 129,
+      "name": "Cine 10",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-5f5bf8131491",
+      "number": 130,
+      "name": "Sinema TV 1000",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-151b5a40e0ea",
+      "number": 131,
+      "name": "Sinema TV 2",
+      "category": "SİNEMA KANALLARI",
+      "categories": [
+        "SİNEMA KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "restricted",
+      "officialWebsite": "http://sinematv2.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-6ce268797500",
+      "number": 132,
+      "name": "TLC",
+      "category": "EĞLENCE / TEMATİK KANALLAR",
+      "categories": [
+        "EĞLENCE / TEMATİK KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://img-tlctv.mncdn.com/logo.png?v=1.1",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.tlctv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-29b501fd7489",
+      "number": 133,
+      "name": "Kanal 5",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://kanal5.com.tr/wp-content/uploads/2026/08/kanal5logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "http://kanal5.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-a82ad1ef3106",
+      "number": 134,
+      "name": "Kanal 15",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://kanal15.com.tr/favicon.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.kanal15.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_site_icon"
+    },
+    {
+      "id": "ch-b182f6536101",
+      "number": 135,
+      "name": "Kanal 19",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.kanal19tv.com/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-997d0968048e",
+      "number": 136,
+      "name": "Kanal 23",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.kanal23.com/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-26d3c2884f0f",
+      "number": 137,
+      "name": "Kanal 34",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://kanal34.tv/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-82159eeff894",
+      "number": 138,
+      "name": "Kanal 42",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.kanal42haber.com/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-4d25f0e0cd20",
+      "number": 139,
+      "name": "Kanal 46",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-565a816c90e2",
+      "number": 140,
+      "name": "Kanal 60",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-7f8cc718bc14",
+      "number": 141,
+      "name": "Kanal 28",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-4945845c2f65",
+      "number": 142,
+      "name": "Kanal E",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-f4960a55b829",
+      "number": 143,
+      "name": "Kanal S",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.kanals.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-765d9fe3beeb",
+      "number": 144,
+      "name": "Kanal V",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": "https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.kanalv.com.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.394017+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8",
+          "pageUrl": "https://www.artidijitalmedya.com/embed/tv/kanalv/",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "034646f444b4f84d"
+        }
+      ]
+    },
+    {
+      "id": "ch-dd4a6f3fbe1d",
+      "number": 145,
+      "name": "Kay TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.kaytv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-6e808233a365",
+      "number": 146,
+      "name": "Erciyes TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-b2a98171167e",
+      "number": 147,
+      "name": "Bursa TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.bursatv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-7c6674fda7af",
+      "number": 148,
+      "name": "Kocaeli TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": "https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.kocaelitv.com.tr/",
+      "verifiedAt": "2026-12-05T07:47:19.394071+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8",
+          "pageUrl": "https://player.taksimbilisim.com/kocaelitv?ayarlar=uniform",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "1d1f94a7456405f4"
+        }
+      ]
+    },
+    {
+      "id": "ch-2b08268f3627",
+      "number": 149,
+      "name": "TV9 İzmir",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-25d167e33036",
+      "number": 150,
+      "name": "Line TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://linehaber.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-286fc9e2b4fc",
+      "number": 151,
+      "name": "Altaş TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "http://www.altastv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-69e0f3469211",
+      "number": 152,
+      "name": "Çay TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://www.caytv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-406239264cb5",
+      "number": 153,
+      "name": "Mavi Karadeniz TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "http://www.mavikaradeniztv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-7c069e846336",
+      "number": 154,
+      "name": "Kaçkar TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-d966bc6bc703",
+      "number": 155,
+      "name": "Güneş TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-714cf6531514",
+      "number": 156,
+      "name": "Vizyon 58",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "http://www.vizyon58.com/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-a443468e2d1c",
+      "number": 157,
+      "name": "DRT Denizli",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.drttv.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-de51a6f595f7",
+      "number": 158,
+      "name": "Ege TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-65223b2a5ed3",
+      "number": 159,
+      "name": "Tempo TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "http://www.tempo-tv.com/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-33fcbcb9cdb3",
+      "number": 160,
+      "name": "İçel TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-3beaf913ca3d",
+      "number": 161,
+      "name": "Can TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://cantv.tv/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-47dc4ede774d",
+      "number": 162,
+      "name": "tvDEN",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://tvden.com.tr/media/denge/TUolmqfbupYWUDOymOenfreAjISJQPJZMLIXrvbXshdupHCh.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://tvden.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-3600ffcf5fab",
+      "number": 163,
+      "name": "Bir TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://birtv.tv/assets/upload/637f83951df60.png",
+      "primaryUrl": "https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://birtv.tv/",
+      "verifiedAt": "2026-12-05T07:47:19.394230+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8",
+          "pageUrl": "https://player.taksimbilisim.com/birtv",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "2f51c776a7d44b73"
+        }
+      ],
+      "logoKind": "image_response"
+    },
+    {
+      "id": "ch-b1355302d426",
+      "number": 164,
+      "name": "Bi Kanal TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.bikanal.com/frontend/img/logo.webp",
+      "primaryUrl": "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.bikanal.com/canli-yayin",
+      "verifiedAt": "2026-12-05T07:47:19.394248+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8",
+          "pageUrl": "https://www.bikanal.com/canli-yayin",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "eb43ab5a17f0097a"
+        }
+      ],
+      "logoKind": "image_response"
+    },
+    {
+      "id": "ch-c7db7904d70f",
+      "number": 165,
+      "name": "Edessa TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": "https://canli.edessatv.com/hls/stream.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "http://www.edessatv.com/",
+      "verifiedAt": "2026-12-05T07:47:19.394267+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://canli.edessatv.com/hls/stream.m3u8",
+          "pageUrl": "http://www.edessatv.com/",
+          "basis": "broadcaster_domain",
+          "protocol": "hls",
+          "testId": "a3a2370c5167770d"
+        }
+      ]
+    },
+    {
+      "id": "ch-c3a74aac0ace",
+      "number": 166,
+      "name": "GRT TV",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.grt.com.tr/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-4660c614dda8",
+      "number": 167,
+      "name": "World Türk",
+      "category": "YEREL VE BÖLGESEL KANALLAR",
+      "categories": [
+        "YEREL VE BÖLGESEL KANALLAR"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://worldturk.com.tr/world-turk-tv-canli-yayin-izle/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-b6839ed1b437",
+      "number": 168,
+      "name": "DW Deutsch",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [
+        "DW TV (Almanca)"
+      ],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.dw.com/de/live-tv/s-100817",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-0b0c6fe7f0bc",
+      "number": 169,
+      "name": "France 24 English",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.france24.com/en/live",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "image_response"
+    },
+    {
+      "id": "ch-8fddfe2901e7",
+      "number": 170,
+      "name": "France 24 French",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [
+        "France 24 Français"
+      ],
+      "logoUrl": "https://s.france24.com/media/display/634f1244-ef32-11f1-adcd-abf6b28f8633/w:720/p:16x9/NatoVsMissile.png",
+      "primaryUrl": "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.france24.com/fr/direct",
+      "verifiedAt": "2026-12-05T07:47:19.395161+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8",
+          "pageUrl": "https://www.france24.com/fr/direct",
+          "basis": "broadcaster_domain",
+          "protocol": "hls",
+          "testId": "90389cdbc32cf33e"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-f93a793eb859",
+      "number": 171,
+      "name": "Al Jazeera English",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.aljazeera.com/static/media/aj-logo-white.24cf5afb.svg",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.aljazeera.com/live",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-285f2e82fda1",
+      "number": 172,
+      "name": "Al Jazeera Arabic",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://www.aljazeera.net/favicon_aja-v2.ico",
+      "primaryUrl": "https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.aljazeera.net/",
+      "verifiedAt": "2026-12-05T07:47:19.394673+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8",
+          "pageUrl": "https://www.aljazeera.net/",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "43f68f4caf934b93"
+        }
+      ],
+      "logoKind": "publisher_site_icon"
+    },
+    {
+      "id": "ch-34ddda93e7ee",
+      "number": 173,
+      "name": "CNN International",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://edition.cnn.com/media/sites/cnn/apple-touch-icon.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://edition.cnn.com/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_site_icon"
+    },
+    {
+      "id": "ch-0fb9765e58d2",
+      "number": 174,
+      "name": "Bloomberg",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": "https://bloomberg.com/media-manifest/streams/eu.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "https://www.bloomberg.com/live/us/btv",
+      "verifiedAt": "2026-12-05T07:47:19.394909+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://bloomberg.com/media-manifest/streams/eu.m3u8",
+          "pageUrl": "https://www.bloomberg.com/live/us/btv",
+          "basis": "broadcaster_domain",
+          "protocol": "hls",
+          "testId": "89a55b70a92f8a5a"
+        }
+      ],
+      "feed": "Bloomberg TV Europe"
+    },
+    {
+      "id": "ch-25d4aa864f3c",
+      "number": 175,
+      "name": "CGTN",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [
+        "CGTN (Çin)"
+      ],
+      "logoUrl": "https://www.cgtn.com/favicon.ico",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.cgtn.com/tv",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_site_icon"
+    },
+    {
+      "id": "ch-08cd6eac7164",
+      "number": 176,
+      "name": "Russia 24",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [],
+      "logoUrl": "https://cdn.vesti.ru/static/favicon.ico",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "http://vesti.ru/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_site_icon"
+    },
+    {
+      "id": "ch-f658f92cb168",
+      "number": 177,
+      "name": "CCTV 4",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [
+        "CCTV 4 (Çin)"
+      ],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://tv.cctv.com/live/cctv4/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-4e9667ee3148",
+      "number": 178,
+      "name": "AZ TV",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [
+        "AZ TV (Azerbaycan)"
+      ],
+      "logoUrl": "https://admin.aztv.az/userfiles/files/a.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "http://www.aztv.az/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-c271c914b8a8",
+      "number": 179,
+      "name": "Euro D (Avrupa)",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-6a4d465a0adb",
+      "number": 180,
+      "name": "Turkmeneli TV",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [
+        "Turkmeneli TV (Irak)"
+      ],
+      "logoUrl": "https://imagecdn.turkmenelitv.com/logo-turk.png",
+      "primaryUrl": "https://stream-135962.castr.net/5ff366a512987e2c0a3dabfe/live_c0fe2ca0d9bf11f18685530ed38e3843/index.m3u8",
+      "fallbackUrls": [],
+      "enabled": true,
+      "status": "verified",
+      "officialWebsite": "http://www.turkmenelitv.com/",
+      "verifiedAt": "2026-12-05T07:47:19.395069+00:00",
+      "sourceEvidence": [
+        {
+          "url": "https://stream-135962.castr.net/5ff366a512987e2c0a3dabfe/live_c0fe2ca0d9bf11f18685530ed38e3843/index.m3u8",
+          "pageUrl": "https://www.turkmenelitv.com/sayfalar/canli-tv",
+          "basis": "official_page_exact",
+          "protocol": "hls",
+          "testId": "b44fae6e1bab937f"
+        }
+      ],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-d696bf7e6d9c",
+      "number": 181,
+      "name": "Saudi TV",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [
+        "Saudi TV (Suudi Arabistan)"
+      ],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-0f590bae658a",
+      "number": 182,
+      "name": "Hayat 2",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [
+        "Hayat 2 (Lübnan)"
+      ],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-c9ea5562982d",
+      "number": 183,
+      "name": "TV5 Monde",
+      "category": "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)",
+      "categories": [
+        "ULUSLARARASI / YABANCI KANALLAR (Türkiye'de Yayın Yapan)"
+      ],
+      "aliases": [
+        "TV5 Monde (Fransa)"
+      ],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "http://www.tv5monde.com/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-2a9ceacdf3c9",
+      "number": 184,
+      "name": "BRT 1",
+      "category": "KKTC KANALLARI",
+      "categories": [
+        "KKTC KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://brtk.net/canli-yayin/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-68910eceae53",
+      "number": 185,
+      "name": "BRT 2",
+      "category": "KKTC KANALLARI",
+      "categories": [
+        "KKTC KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "https://brtk.net/canli-yayin/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-23b9cb4c4194",
+      "number": 186,
+      "name": "Ada TV",
+      "category": "KKTC KANALLARI",
+      "categories": [
+        "KKTC KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": "https://adatv.tv/images/logo.png",
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "failed",
+      "officialWebsite": "http://adatv.tv/",
+      "verifiedAt": null,
+      "sourceEvidence": [],
+      "logoKind": "publisher_page_logo"
+    },
+    {
+      "id": "ch-da7effc60c56",
+      "number": 187,
+      "name": "Akdeniz TV",
+      "category": "KKTC KANALLARI",
+      "categories": [
+        "KKTC KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": null,
+      "verifiedAt": null,
+      "sourceEvidence": []
+    },
+    {
+      "id": "ch-a4da56025c14",
+      "number": 188,
+      "name": "Kıbrıs Genç TV",
+      "category": "KKTC KANALLARI",
+      "categories": [
+        "KKTC KANALLARI"
+      ],
+      "aliases": [],
+      "logoUrl": null,
+      "primaryUrl": null,
+      "fallbackUrls": [],
+      "enabled": false,
+      "status": "unverified",
+      "officialWebsite": "https://www.kibrisgenctv.com/",
+      "verifiedAt": null,
+      "sourceEvidence": []
+    }
+  ]
+}
