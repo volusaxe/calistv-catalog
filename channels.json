@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1796456904,
-  "generatedAt": "2026-12-16T21:15:00.445826Z",
+  "catalogVersion": 1796456905,
+  "generatedAt": "2026-12-18T22:12:25.241288Z",
   "sourceDocument": "turkiye-tv-kanallari.txt",
   "sourceDocumentSha256": "81dc0bfe1ff2c21a8fb2a03081f27b314b63d3cb5ffd0882d12ee64632f72621",
   "inputEntryCount": 212,
@@ -3471,14 +3471,14 @@
       ],
       "aliases": [],
       "logoUrl": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
-      "primaryUrl": "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_900.m3u8",
+      "primaryUrl": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_900.m3u8",
       "fallbackUrls": [
-        "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_900.m3u8"
+        "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_900.m3u8"
       ],
       "enabled": true,
       "status": "verified",
       "officialWebsite": "https://www.france24.com/en/live",
-      "verifiedAt": "2026-12-16T21:15:00.445826Z",
+      "verifiedAt": "2026-12-18T22:12:25.241288Z",
       "sourceEvidence": [
         {
           "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_900.m3u8",
