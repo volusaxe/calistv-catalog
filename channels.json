@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1796456907,
-  "generatedAt": "2026-12-23T14:03:05.592666Z",
+  "catalogVersion": 1796456908,
+  "generatedAt": "2026-12-31T06:51:42.535766Z",
   "sourceDocument": "turkiye-tv-kanallari.txt",
   "sourceDocumentSha256": "81dc0bfe1ff2c21a8fb2a03081f27b314b63d3cb5ffd0882d12ee64632f72621",
   "inputEntryCount": 212,
@@ -17,15 +17,15 @@
       ],
       "aliases": [],
       "logoUrl": "https://cdn-s.pr.trt.com.tr/trt1/svg/logo-trt1.svg",
-      "primaryUrl": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+      "primaryUrl": "https://trt.daioncdn.net/trt-1/master.m3u8?app=clean",
       "fallbackUrls": [
-        "https://trt.daioncdn.net/trt-1/master.m3u8?app=clean",
+        "https://tv-trt1.medya.trt.com.tr/master.m3u8",
         "https://tv-trt1-dash.medya.trt.com.tr/master.mpd"
       ],
       "enabled": true,
       "status": "verified",
       "officialWebsite": "https://www.trt1.com.tr/",
-      "verifiedAt": "2026-12-05T07:47:19.388631+00:00",
+      "verifiedAt": "2026-12-31T06:51:42.535766Z",
       "sourceEvidence": [
         {
           "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
